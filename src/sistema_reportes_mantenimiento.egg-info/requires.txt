@@ -1,0 +1,5 @@
+psycopg[binary]<4,>=3.2
+reportlab<5,>=4
+
+[build]
+pyinstaller<7,>=6

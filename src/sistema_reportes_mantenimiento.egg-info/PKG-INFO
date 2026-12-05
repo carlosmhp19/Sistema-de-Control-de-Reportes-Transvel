@@ -1,0 +1,9 @@
+Metadata-Version: 2.4
+Name: sistema-reportes-mantenimiento
+Version: 0.1.0
+Summary: Sistema interno para gestionar reportes de mantenimiento informatico.
+Requires-Python: >=3.10
+Requires-Dist: psycopg[binary]<4,>=3.2
+Requires-Dist: reportlab<5,>=4
+Provides-Extra: build
+Requires-Dist: pyinstaller<7,>=6; extra == "build"

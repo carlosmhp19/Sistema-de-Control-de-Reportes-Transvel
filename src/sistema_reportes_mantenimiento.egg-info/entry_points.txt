@@ -1,0 +1,3 @@
+[console_scripts]
+transvel = mantenimiento.ui.desktop:run
+transvel-init-db = mantenimiento.db.initialize:main

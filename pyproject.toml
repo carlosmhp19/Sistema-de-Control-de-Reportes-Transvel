@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sistema-reportes-mantenimiento"
+version = "0.1.0"
+description = "Sistema interno para gestionar reportes de mantenimiento informatico."
+requires-python = ">=3.10"
+dependencies = [
+    "psycopg[binary]>=3.2,<4",
+    "reportlab>=4,<5",
+]
+
+[project.optional-dependencies]
+build = ["pyinstaller>=6,<7"]
+
+[project.scripts]
+transvel = "mantenimiento.ui.desktop:run"
+transvel-init-db = "mantenimiento.db.initialize:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"mantenimiento.ui" = ["assets/*"]
+
